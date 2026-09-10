@@ -1,35 +1,4 @@
 <!-- Bannière -->
-```mermaid
-sequenceDiagram
-    autonumber
-    participant Cmd as Commande
-    participant FXS as FormationXmlSync
-    participant SXS as SuiviXmlSync
-    participant XML as XML disque
-    participant Fdb as formations
-    participant PTS as Svc parcours
-    participant Pdb as parcours + stats
-
-    Note over Cmd,Pdb: PHASE 1 - sync:formations
-    Cmd->>FXS: run('f' / 'hf' / 'c')
-    FXS->>XML: lit + parse les sessions
-    loop chaque session
-        FXS->>Fdb: crée / met à jour la formation
-    end
-    FXS->>Fdb: archive les formations non vues
-    FXS-->>Cmd: bilan formations
-
-    Note over Cmd,Pdb: PHASE 2 - sync:suivi
-    Cmd->>SXS: run('f' / 'hf' / 'c')
-    SXS->>XML: lit + parse les sessions
-    SXS->>Fdb: résout chaque session -> formation
-    SXS->>SXS: construit events[formation][agent]
-    SXS->>PTS: reconcile(events, type)
-    PTS->>Pdb: 3 lectures, diff mémoire, écritures par lots
-    PTS-->>SXS: compteurs
-    SXS-->>Cmd: bilan parcours
-```
-
 <p align="center">
   <img src="https://i.postimg.cc/sf5H5m11/Enkeli-Neptune-Trip.jpg">
 </p>
