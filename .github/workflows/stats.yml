@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 4 * * *"
   workflow_dispatch:
+  push:
+    paths: ["scripts/**", ".github/workflows/stats.yml"]
 
 permissions:
   contents: write
