@@ -12,17 +12,8 @@
 comment chaque brique fonctionne, puis je la rends propre et durable. Mes projets tournent autour du développement
 d'applications, du web et de l'auto-hébergement, avec un pied dans la production musicale.
 
-## Projets
-
-| Projet | Ce que c'est | Technologies |
-| --- | --- | --- |
-| **[Deltacube](https://deltacube.fr)** | Mon projet depuis février 2024 : un univers Minecraft construit seul, de A à Z. Deux serveurs, un [launcher maison](https://github.com/Spiralyfox/Deltacube-Launcher) et une trentaine de mods écrits pour lui. [Présentation](https://spiralyfox.fr/deltacube) | Java, Fabric, TypeScript, MySQL |
-| **[Spiralydata](https://github.com/Spiralyfox/Spiralydata)** | Synchronisation de fichiers en temps réel entre un hôte et plusieurs clients par WebSocket, avec gestion des conflits, filtres et sauvegardes horodatées. | Go, WebSocket |
-| **[Glitch Maker](https://github.com/Spiralyfox/GlitchMaker)** | Station d'effets audio pour le sound design : 26 effets non destructifs, automations, timeline multi-clips et historique complet. | Python |
-| **[Skripts for Minecraft](https://github.com/Spiralyfox/skripts-for-minecraft)** | Scripts Skript libres d'usage pour serveurs Spigot et Paper. | Skript |
-
-Les réalisations du BTS (GLPI, application C#, site Bar à Chats, veilles technologiques) sont détaillées sur
-[spiralyfox.fr](https://spiralyfox.fr), et leur suivi se trouve dans [Portfolio-project](https://github.com/Spiralyfox/Portfolio-project).
+Pour en apprendre plus sur moi, mon portfolio [spiralyfox.fr](https://spiralyfox.fr) rassemble mes projets,
+mon parcours et le reste de mes informations.
 
 ## Compétences et outils
 
