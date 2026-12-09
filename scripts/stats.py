@@ -99,14 +99,14 @@ text{{font-family:{FONT};fill:{t['text']}}} .m{{fill:{t['muted']};font-size:12px
 
 
 def overview(s, t):
-    items = [("Contributions", s["total"]), ("Commits", s["commits"]), ("Pull requests", s["prs"]),
+    items = [("Contributions", s["total"]), ("Commits", s["commits"]), ("Étoiles reçues", s["stars"]),
              ("Dépôts publics", s["repos"]), ("Série actuelle", f'{s["streak"][0]} j'), ("Meilleure série", f'{s["streak"][1]} j')]
     body = ""
     for i, (label, val) in enumerate(items):
         x, y = 24 + (i % 3) * 132, 86 + (i // 3) * 74
         body += (f'<g class="f" style="animation-delay:{i * 80}ms"><text x="{x}" y="{y}" class="n">{escape(str(val))}</text>'
                  f'<text x="{x}" y="{y + 20}" class="m">{label}</text></g>')
-    body += f'<text x="24" y="232" class="m" style="font-size:11px">Sur les 12 derniers mois · {s["stars"]} étoiles · {s["followers"]} abonnés</text>'
+    body += f'<text x="24" y="232" class="m" style="font-size:11px">Sur les 12 derniers mois · {s["followers"]} abonnés</text>'
     return card(420, 250, t, body, "Activité GitHub")
 
 
